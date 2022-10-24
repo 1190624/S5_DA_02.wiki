@@ -11,4 +11,4 @@
 * [Referências](TODO)
 * [Glossário e Acrónimos](TODO)
 
-Autores: S5_DA_02
+Autores: Grupo S5_DA_02
