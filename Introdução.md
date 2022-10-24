@@ -6,7 +6,7 @@
 
 
   A Wiki é constituída pelas seguintes secções:
-* [Documentação do Plano e Visão Geral](TODO)
+* [Documentação do Plano e Visão Geral](Documentação do Plano e Visão Geral)
 * [Arquitetura Base](TODO)
 * [Vistas](TODO)
 * [Mapeamento das Vistas](TODO)
